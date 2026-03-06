@@ -1,0 +1,22 @@
+# Environments
+.env
+myenv/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit config (if any local overrides)
+.streamlit/
+
+# Generated blog images (optional)
+# images/
