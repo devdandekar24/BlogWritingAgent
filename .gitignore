@@ -15,10 +15,18 @@ __pycache__/
 .idea/
 .DS_Store
 
-# Streamlit config (if any local overrides)
+# Streamlit config
 .streamlit/
 
+# Documents & PDFs
+*.pdf
 **/*.pdf
 
-# Generated blog images (optional)
-# images/
+# Databases & Vector Stores
+*.db
+*.sqlite3
+chroma_db/
+
+# Generated blog images
+images/*.png
+images/*.jpg
