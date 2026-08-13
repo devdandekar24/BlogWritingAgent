@@ -18,5 +18,7 @@ __pycache__/
 # Streamlit config (if any local overrides)
 .streamlit/
 
+**/*.pdf
+
 # Generated blog images (optional)
 # images/
